@@ -11,7 +11,7 @@ def get_device(force_cpu=True):
     Automaticly selects the most suitable device for the model training and inference.
 
     Args: 
-        force_cpu (Bool): True, forces the use of CPU even if a GPU is avalable. Defaults to false
+        force_cpu (Bool): True, forces the use of CPU even if a GPU is avalable. Defaults to true
     Returns:
         torch.device: The selected device (CPU, Cuda or another supported backend)
     """
